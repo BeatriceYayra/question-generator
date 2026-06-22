@@ -1,0 +1,25 @@
+# 🤖 Question Generator
+
+A powerful web application that instantly generates custom practice questions based on any subject and topic. Perfect for students, teachers, and anyone who wants to create study materials quickly!
+
+![Question Generator Demo](https://via.placeholder.com/800x400/0b1e33/ffffff?text=Question+Generator)
+
+## ✨ Features
+
+- 📚 **Any Subject** - Enter any subject (Biology, History, Math, etc.)
+- 🎯 **Any Topic** - Get specific questions about your chosen topic
+- 🔢 **Custom Count** - Choose between 1-15 questions
+- ⚡ **Instant Generation** - Get questions in seconds
+- 🎨 **Clean Interface** - Beautiful, user-friendly design
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| **FastAPI** | Backend web framework |
+| **Python** | Core programming language |
+| **HTML/CSS** | Frontend interface |
+| **Uvicorn** | ASGI server |
+| **Jinja2** | HTML templating |
+
+## 📁 Project Structure
